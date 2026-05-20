@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+build-check/
+build-check-codex/
+build-check-codex-align/
+*.user
